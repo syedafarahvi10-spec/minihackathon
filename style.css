@@ -1,0 +1,24 @@
+
+.shade{
+    background-color: #FAFAFA;
+}
+.button{
+    background-color: #ffffff;
+    border-radius: 20px;
+}
+.linearcolor{
+    background-image: linear-gradient(#C1DEE8,#FBD9B9);
+}
+.emailbutton{
+    background-color: #1F1F1F;
+    color: #FAFAFA;
+}
+.firstbutton{
+    border: none;
+}
+.cards{
+    border: none;
+}
+.flex{
+    display: flex;
+}
